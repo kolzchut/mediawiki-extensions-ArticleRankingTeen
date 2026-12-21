@@ -19,7 +19,8 @@ module.exports = function ( grunt ) {
 			},
 			all: [
 				'**/*.js{,on}',
-				'!{vendor,node_modules}/**'
+				'!{vendor,node_modules}/**',
+				'!package-lock.json'
 			]
 		},
 		banana: conf.MessagesDirs,
